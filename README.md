@@ -1,31 +1,37 @@
-<img align="right" src="./pm.svg" width="215" alt="Monograma PM sobre três camadas em azul e turquesa">
+<a href="https://pedroxhmartins.github.io/portfolio/?lang=pt"><img src="./capa.png" width="100%" alt="Pedro Martins · Analista de TI · Sistemas, automação e dados. Abrir portfólio"></a>
 
-# Pedro Martins
+<p align="center">
+  <a href="https://pedroxhmartins.github.io/portfolio/?lang=pt"><strong>Portfólio interativo</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/pedromartinstec/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://pedroxhmartins.github.io/portfolio/Pedro-Martins-CV.pdf">Currículo em PDF</a> &nbsp; · &nbsp;
+  <a href="https://pedroxhmartins.github.io/portfolio/en/">English portfolio</a>
+</p>
 
-**Analista de TI · Brasília, Brasil**
+Sou **Pedro Martins**, analista de TI em Brasília. Desenvolvo sistemas, integro aplicações com APIs REST e automatizo processos. Gosto de transformar regras de negócio em exemplos que qualquer pessoa pode executar, testar e adaptar.
 
-Na EasyTech, trabalho com sistemas de e-commerce, integração de APIs e automação de processos. Gosto de começar pela rotina de quem usa o sistema. Um pedido que recebe três atualizações, por exemplo, ainda precisa aparecer uma única vez no painel.
+## Projetos em código
 
-[Portfólio em português](https://pedroxhmartins.github.io/portfolio/?lang=pt) · [English portfolio](https://pedroxhmartins.github.io/portfolio/en/) · [LinkedIn](https://www.linkedin.com/in/pedromartinstec/)
+<a href="https://github.com/Pedroxhmartins/agenda-dia-util"><img src="./agenda.png" width="49%" alt="Python · Dia útil anterior. Para um evento na segunda, dia 11, com feriado na sexta, o preparo passa para quinta, dia 7."></a> <a href="https://github.com/Pedroxhmartins/prazos-de-pedidos"><img src="./pedidos.png" width="49%" alt="SQLite · Atrasos por canal. O canal A registra 20%, o B registra 12% e o C registra 8%."></a>
 
-<br clear="right">
+- **[Dia útil anterior](https://github.com/Pedroxhmartins/agenda-dia-util)** · Como calcular uma data de preparo quando há feriados consecutivos? Experimente sete cenários em Python, incluindo uma virada de ano.
+- **[Atrasos por canal](https://github.com/Pedroxhmartins/prazos-de-pedidos)** · O canal B tem mais atrasos, mas o A tem a maior taxa. Veja como a consulta SQL chega a esse resultado sem contar o mesmo pedido duas vezes.
 
-## Projetos para explorar
+Os exemplos usam dados fictícios. Para testar as regras no navegador, abra as [quatro demonstrações do portfólio](https://pedroxhmartins.github.io/portfolio/?lang=pt#projetos).
 
-| Projeto | O que você pode testar |
-| --- | --- |
-| [Portfólio bilíngue](https://pedroxhmartins.github.io/portfolio/) | Compare o fluxo de abertura de chamados, simule um feriado e explore os painéis de pedidos e garantias. |
-| [Pedidos fora do prazo](https://github.com/Pedroxhmartins/prazos-de-pedidos) | Veja como uma consulta SQL usa a última atualização de cada pedido para calcular o volume e a taxa de atrasos por canal. |
-| [Agenda do dia útil anterior](https://github.com/Pedroxhmartins/agenda-dia-util) | Experimente uma regra de calendário em Python com fins de semana, feriados consecutivos e mudança de ano. |
+## Formação e prática
 
-Os exemplos usam dados fictícios e podem ser executados sem acesso a serviços internos.
+**Análise e Desenvolvimento de Sistemas** · Anhanguera Educacional · 2024 a 2026
 
-## Ferramentas e aprendizado
+No trabalho, uso APIs REST e TOTVS Protheus. Nos estudos, pratico Python, SQL e Java com foco em automação, tratamento de dados e testes.
 
-- **No trabalho** · Power BI, APIs REST, TOTVS Protheus e Google Sheets.
-- **Em estudo** · SQL, Python e Java em nível básico.
-- **Formação** · Análise e Desenvolvimento de Sistemas, Anhanguera Educacional.
+<details>
+<summary><strong>In English · About me and my projects</strong></summary>
 
-## In English
+I’m an IT analyst based in Brasília, Brazil. I build business software, integrate systems through REST APIs and automate workflows. I use small, reproducible examples to explore how business rules work in practice.
 
-I’m an IT analyst based in Brasília, Brazil. I work on business systems, API integrations and Power BI dashboards for e-commerce teams. My [interactive portfolio](https://pedroxhmartins.github.io/portfolio/en/) includes four projects, sample data and a [résumé in English](https://pedroxhmartins.github.io/portfolio/en/Pedro-Martins-Resume.pdf).
+- [Previous business day](https://github.com/Pedroxhmartins/agenda-dia-util) uses Python to handle weekends, holidays and year boundaries.
+- [Overdue orders](https://github.com/Pedroxhmartins/prazos-de-pedidos) uses SQLite to compare late order counts and rates across channels without counting an order twice.
+
+[Explore four interactive demos](https://pedroxhmartins.github.io/portfolio/en/) · [Download my résumé](https://pedroxhmartins.github.io/portfolio/en/Pedro-Martins-Resume.pdf)
+
+</details>
