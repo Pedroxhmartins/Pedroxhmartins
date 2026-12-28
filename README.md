@@ -11,6 +11,21 @@ Sou **Pedro Martins**, analista de TI em Brasília. Desenvolvo sistemas, integro
 
 ## Projetos em código
 
+### [Quem voltou a comprar?](https://github.com/Pedroxhmartins/retencao-coortes)
+
+<a href="https://pedroxhmartins.github.io/retencao-coortes/"><img src="./recompra.svg" width="100%" alt="Abrir o painel de recompra. No mês seguinte, 284 dos 658 clientes elegíveis voltaram a comprar. A taxa foi de 43,2% nos dados simulados."></a>
+
+[**Explorar o painel**](https://pedroxhmartins.github.io/retencao-coortes/) · [Consulta SQL](https://github.com/Pedroxhmartins/retencao-coortes/blob/main/coortes.sql) · [Gerador em Python](https://github.com/Pedroxhmartins/retencao-coortes/blob/main/gerar.py)
+
+### Sistemas e automação
+
+| Projeto | Cenário que você pode testar |
+| --- | --- |
+| [**API de reservas**](https://github.com/Pedroxhmartins/api-reservas) | Duas requisições disputam as últimas quatro unidades. Veja como a transação em SQLite impede que o saldo fique negativo. |
+| [**Fila de tarefas**](https://github.com/Pedroxhmartins/fila-resiliente) | Uma impressora fica ocupada e um modelo de etiqueta falha. A fila agenda novas tentativas e guarda o histórico para reprocessamento. |
+
+### Outros estudos
+
 <a href="https://github.com/Pedroxhmartins/agenda-dia-util"><img src="./agenda.png" width="49%" alt="Python · Dia útil anterior. Para um evento na segunda, dia 11, com feriado na sexta, o preparo passa para quinta, dia 7."></a> <a href="https://github.com/Pedroxhmartins/prazos-de-pedidos"><img src="./pedidos.png" width="49%" alt="SQLite · Atrasos por canal. O canal A registra 20%, o B registra 12% e o C registra 8%."></a>
 
 - **[Dia útil anterior](https://github.com/Pedroxhmartins/agenda-dia-util)** · Como calcular uma data de preparo quando há feriados consecutivos? Experimente sete cenários em Python, incluindo uma virada de ano.
@@ -29,6 +44,9 @@ No trabalho, uso APIs REST e TOTVS Protheus. Nos estudos, pratico Python, SQL e 
 
 I’m an IT analyst based in Brasília, Brazil. I build business software, integrate systems through REST APIs and automate workflows. I use small, reproducible examples to explore how business rules work in practice.
 
+- [Customer retention dashboard](https://pedroxhmartins.github.io/retencao-coortes/) compares repeat purchases by cohort using synthetic orders. [SQL and Python source](https://github.com/Pedroxhmartins/retencao-coortes).
+- [Inventory API](https://github.com/Pedroxhmartins/api-reservas) handles concurrent reservations, retries and cancellations with SQLite transactions.
+- [Persistent queue](https://github.com/Pedroxhmartins/fila-resiliente) demonstrates retry delays, worker timeouts and manual recovery.
 - [Previous business day](https://github.com/Pedroxhmartins/agenda-dia-util) uses Python to handle weekends, holidays and year boundaries.
 - [Overdue orders](https://github.com/Pedroxhmartins/prazos-de-pedidos) uses SQLite to compare late order counts and rates across channels without counting an order twice.
 
